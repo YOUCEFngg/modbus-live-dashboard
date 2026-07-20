@@ -646,14 +646,5 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-## Acknowledgments
-
-- [simonvetter/modbus](https://github.com/simonvetter/modbus) — Excellent native Go Modbus library
-- [Gorilla WebSocket](https://github.com/gorilla/websocket) — Robust WebSocket implementation
-- [Chart.js](https://www.chartjs.org/) — Beautiful, simple charts
-
----
-
 <p align="center">
-  Built with ❤️ and Go
 </p>
