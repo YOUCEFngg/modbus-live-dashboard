@@ -120,3 +120,9 @@ func (c *Client) getTimeout() time.Duration {
 	}
 	return d
 }
+
+// Reconnect closes old connection and creates new one
+func (c *Client) Reconnect() error {
+	c.Close()
+	return c.Connect()
+}

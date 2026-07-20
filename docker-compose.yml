@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  # The Modbus simulator (for testing)
+  simulator:
+    build:
+      context: .
+      dockerfile: Dockerfile.simulator
+    ports:
+      - "1502:1502"
+    networks:
+      - modbus-net
+
+  # The dashboard
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro
+    depends_on:
+      - simulator
+    networks:
+      - modbus-net
+
+networks:
+  modbus-net:
+    driver: bridge
