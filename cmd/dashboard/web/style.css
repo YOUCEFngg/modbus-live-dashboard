@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #1a1a2e;
+    color: #eee;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.status {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.status.connected {
+    background: #00d26a;
+    color: #000;
+}
+
+.status.disconnected {
+    background: #ff4757;
+    color: #fff;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.metric-card {
+    background: #16213e;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #00d26a;
+}
+
+.metric-card h3 {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.metric-card .value {
+    font-size: 32px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.metric-card .unit {
+    font-size: 14px;
+    color: #888;
+}
+
+.charts {
+    background: #16213e;
+    padding: 20px;
+    border-radius: 10px;
+    height: 400px;
+}
+
+canvas {
+    max-height: 360px;
+}
